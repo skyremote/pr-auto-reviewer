@@ -10,7 +10,7 @@ comments through `gh pr review`, and applies one of two labels so humans know wh
 ## Setup
 
 1. Clone this repo (this is the *config* repo — it doesn't need to be the same repo you're reviewing).
-2. At [cloud.ai/code/routines](https://cloud.ai/code/routines), create a new routine:
+2. At [claude.ai/code/routines](https://claude.ai/code/routines), create a new routine:
    - **Trigger:** GitHub event → `pull_request.opened`
    - **Source repos:** the repos you want reviewed (you can list more than one)
    - **Prompt:** paste [`ROUTINE.md`](./ROUTINE.md)
